@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "testimonial_settings",
+  "info": {
+    "singularName": "testimonial-setting",
+    "pluralName": "testimonial-settings",
+    "displayName": "Testimonial Settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "testimonials": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::testimonial.testimonial"
+    }
+  }
+}

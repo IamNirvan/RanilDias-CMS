@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero_settings",
+  "info": {
+    "singularName": "hero-setting",
+    "pluralName": "hero-settings",
+    "displayName": "Hero Settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "component",
+      "component": "shared.text-with-highlighted-segment",
+      "repeatable": false
+    },
+    "Description": {
+      "type": "text",
+      "maxLength": 200,
+      "required": true
+    }
+  }
+}

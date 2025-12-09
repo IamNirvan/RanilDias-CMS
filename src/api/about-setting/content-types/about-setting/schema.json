@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_settings",
+  "info": {
+    "singularName": "about-setting",
+    "pluralName": "about-settings",
+    "displayName": "About Settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "maxLength": 50,
+      "required": true
+    },
+    "Subtitle": {
+      "type": "string",
+      "maxLength": 50,
+      "required": false
+    },
+    "Content": {
+      "type": "blocks",
+      "required": true
+    }
+  }
+}
